@@ -53,4 +53,7 @@
 
 <hr>
 
-<p>I'm graduating in 2027 and looking for <strong>software engineering internships</strong> in backend systems and applied AI. <a href="mailto:aadarshakmishra16@gmail.com">Get in touch</a></p>
+<p align="center">
+  Graduating in 2027 &nbsp;·&nbsp; Open to new opportunities &nbsp;·&nbsp;
+  <a href="mailto:aadarshakmishra16@gmail.com">Get in touch ↗</a>
+</p>
